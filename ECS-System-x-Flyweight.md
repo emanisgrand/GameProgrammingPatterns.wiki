@@ -1,0 +1,1 @@
+Takes data and components away from your game object.
